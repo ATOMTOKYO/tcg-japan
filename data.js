@@ -1,0 +1,23 @@
+// TCG JAPAN 商品データ（状態A-/PSA10鑑定済 ポケモンカード 20品）
+const PRODUCTS = [
+  { id: "10999", name: "ミツバ（SR仕様）", set: "157/S-P", rarity: "PROMO", grade: "A-", psa: "PSA10", price: 7500, img: "images/IAP2300023485.jpg" },
+  { id: "10927", name: "フリーザー（Classicキラ）", set: "009/032", rarity: "キラ", grade: "A-", psa: "PSA10", price: 8980, img: "images/IAP2600007019.jpg" },
+  { id: "10645", name: "エーテル財団職員", set: "151/150", rarity: "SR", grade: "A-", psa: "PSA10", price: 12800, img: "images/IAP2300021993.jpg" },
+  { id: "10841", name: "ポリゴンZ", set: "067/081", rarity: "R", grade: "A-", psa: "PSA10", price: 13800, img: "images/IAP2600009339.jpg" },
+  { id: "10742", name: "MピジョットEX", set: "063/087", rarity: "RR", grade: "A-", psa: "PSA10", price: 17800, img: "images/IAP2300021810.jpg" },
+  { id: "10835", name: "フリーザー", set: "023/131", rarity: "R", grade: "A-", psa: "PSA10", price: 21000, img: "images/IAP2600001364.jpg" },
+  { id: "10824", name: "スグリ", set: "129/101", rarity: "SAR", grade: "A-", psa: "PSA10", price: 23800, img: "images/IAP2600000643.jpg" },
+  { id: "11000", name: "カイリューV", set: "073/067", rarity: "SR", grade: "A-", psa: "PSA10", price: 27800, img: "images/IAP2600007071.jpg" },
+  { id: "10840", name: "マリルリ", set: "049/070", rarity: "R", grade: "A-", psa: "PSA10", price: 31000, img: "images/IAP2600009338.jpg" },
+  { id: "10942", name: "ブラッキー", set: "161/S-P", rarity: "PROMO", grade: "A-", psa: "PSA10", price: 35800, img: "images/IAP2600001494.jpg" },
+  { id: "10743", name: "シェイミEX", set: "087/078", rarity: "SR", grade: "A-", psa: "PSA10", price: 39800, img: "images/IAP2300022526.jpg" },
+  { id: "10664", name: "漫才ごっこピカチュウ", set: "407/SM-P", rarity: "PROMO", grade: "A-", psa: "PSA10", price: 50000, img: "images/IAP2600004331.jpg" },
+  { id: "10845", name: "ケーシィ（マクドナルド）", set: "013/018", rarity: "PROMO", grade: "A-", psa: "PSA10", price: 60000, img: "images/IAP2600009343.jpg" },
+  { id: "10693", name: "ミュウツーソウルリンク", set: "056/059", rarity: "R", grade: "A-", psa: "PSA10", price: 61800, img: "images/IAP2600007864.jpg" },
+  { id: "10757", name: "ヤドン＆コダックGX", set: "107/094", rarity: "HR", grade: "A-", psa: "PSA10", price: 65600, img: "images/IAP2300023665.jpg" },
+  { id: "10748", name: "ライチュウ", set: "033/070", rarity: "R", grade: "A-", psa: "PSA10", price: 78000, img: "images/IAP2400003679.jpg" },
+  { id: "10894", name: "わるいマタドガス", set: "旧裏面", rarity: "★", grade: "A-", psa: "PSA10", price: 80000, img: "images/IAP2300024025.jpg" },
+  { id: "10846", name: "ワタルのカイリュー", set: "100/141", rarity: "R", grade: "A-", psa: "PSA10", price: 80000, img: "images/IAP2600009344.jpg" },
+  { id: "10935", name: "ピカチュウ（ミラー）", set: "014/071", rarity: "C", grade: "A-", psa: "PSA10", price: 90700, img: "images/IAP2300023061.jpg" },
+  { id: "10789", name: "ルギアGX", set: "108/095", rarity: "HR", grade: "A-", psa: "PSA10", price: 111000, img: "images/IAP2300023892.jpg" },
+];
